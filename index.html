@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AjdinServices</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body>
+
+    
+    <nav class="navigation">
+        <div class="container">
+            <div class="nav-content">
+                <!-- Logo - Left -->
+                <a href="index.html" class="logo">
+                    <img src="assets/as-logo.jpg" alt="AjdinServices Logo">
+                </a>
+                
+                <!-- Desktop Menu - Center -->
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li class="dropdown">
+                        <a href="#services" class="dropdown-toggle">
+                            Services
+                            <span class="arrow">▼</span>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#services">Video Editing</a></li>
+                            <li><a href="#services">Web Development</a></li>
+                            <li><a href="#services">Web Design</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#work">Work</a></li>
+                    
+                    <!-- Contact button in mobile menu only -->
+                    <li class="mobile-contact-li">
+                        <a href="#contact" class="btn-contact-mobile">Contact</a>
+                    </li>
+                </ul>
+
+                <!-- Right Side: Contact Button (desktop) + Hamburger -->
+                <div class="nav-right">
+                    <a href="#contact" class="btn-contact desktop-contact">Contact</a>
+                    
+                    <!-- Hamburger Menu Button -->
+                    <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+    <section class="hero-section" id="home">
+        <!-- Animated Background -->
+        <div class="hero-animated-bg">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+        </div>
+        
+        <div class="container">
+            <div class="hero-content">
+                <!-- Top Text -->
+                <div class="hero-intro">
+                    <span class="hero-greeting">HEY, I'M AJDIN.</span>
+                    <h4 class="hero-tagline">Bringing Ideas to Life Through Video, Code & Design</h4>
+                </div>
+
+                <!-- Main Title -->
+                <h1 class="hero-title">I CREATE:</h1>
+
+                <!-- 3 Service Circles -->
+                <div class="hero-services">
+                    <div class="hero-circle">
+                        <div class="circle-inner">
+                            <img src="assets/coding-bg.jpeg" alt="Web Development">
+                            <div class="circle-overlay"></div>
+                            <p>Web Development</p>
+                        </div>
+                    </div>
+                    <div class="hero-circle">
+                        <div class="circle-inner">
+                            <img src="assets/video-editing-bg2.jpg" alt="Video Editing">
+                            <div class="circle-overlay"></div>
+                            <p>Video Editing</p>
+                        </div>
+                    </div>
+                    <div class="hero-circle">
+                        <div class="circle-inner">
+                            <img src="assets/design-bg.jpg" alt="Web Design">
+                            <div class="circle-overlay"></div>
+                            <p>Web Design</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CTA Buttons -->
+                <div class="hero-cta">
+                    <a href="#work" class="btn-primary">
+                        <span>View my Work</span>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M4 10h12m0 0l-4-4m4 4l-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                    <a href="#contact" class="btn-secondary">
+                        <span>Let's Talk</span>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M17.5 11.667v3.166a2.083 2.083 0 01-2.271 2.084 20.626 20.626 0 01-8.999-3.2 20.332 20.332 0 01-6.25-6.25 20.626 20.626 0 01-3.197-9.05A2.083 2.083 0 01-1.133-3.75h3.166a2.083 2.083 0 012.084 1.792c.132.998.377 1.98.73 2.925a2.083 2.083 0 01-.468 2.198l-1.339 1.34a16.666 16.666 0 006.25 6.25l1.34-1.34a2.084 2.084 0 012.197-.468c.945.353 1.927.598 2.926.73a2.083 2.083 0 011.791 2.114z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <!-- Left: Morphing Blob Animation -->
+                <div class="blob-container">
+                    <svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#0066FF;stop-opacity:1" />
+                                <stop offset="50%" style="stop-color:#00D4FF;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#0066FF;stop-opacity:1" />
+                            </linearGradient>
+                            <filter id="goo">
+                                <feGaussianBlur in="SourceGraphic" stdDeviation="10" result="blur" />
+                                <feColorMatrix in="blur" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 18 -8" result="goo" />
+                                <feBlend in="SourceGraphic" in2="goo" />
+                            </filter>
+                        </defs>
+                        <path class="blob" fill="url(#gradient)" filter="url(#goo)">
+                            <animate attributeName="d" dur="10s" repeatCount="indefinite"
+                                values="
+                                M440.5,320.5Q418,391,355.5,442.5Q293,494,226,450.5Q159,407,99,367Q39,327,31.5,247.5Q24,168,89,125.5Q154,83,219.5,68Q285,53,335.5,94.5Q386,136,424.5,193Q463,250,440.5,320.5Z;
+                                
+                                M453.78747,319.98894Q416.97789,389.97789,353.96683,436.87838Q290.95577,483.77887,223.95577,447.43366Q156.95577,411.08845,105.64373,365.97789Q54.33169,320.86732,62.67444,252.61056Q71.01719,184.3538,113.01965,135.21007Q155.02211,86.06634,220.52211,66.46683Q286.02211,46.86732,335.5,91.94472Q384.97789,137.02211,437.78747,193.51106Q490.59704,250,453.78747,319.98894Z;
+                                
+                                M411.39826,313.90633Q402.59677,377.81265,342.92059,407.63957Q283.24442,437.46649,215.13648,432.5428Q147.02853,427.61911,82.23325,380.9572Q17.43796,334.29529,20.45223,250.83809Q23.46649,167.38089,82.5856,115.05707Q141.70471,62.73325,212.19045,63.73015Q282.67618,64.72705,352.67308,84.79839Q422.66998,104.86972,421.43486,177.43486Q420.19974,250,411.39826,313.90633Z;
+                                
+                                M440.5,320.5Q418,391,355.5,442.5Q293,494,226,450.5Q159,407,99,367Q39,327,31.5,247.5Q24,168,89,125.5Q154,83,219.5,68Q285,53,335.5,94.5Q386,136,424.5,193Q463,250,440.5,320.5Z;
+                                ">
+                            </animate>
+                        </path>
+                    </svg>
+                    
+                    <!-- Floating particles -->
+                    <div class="particle particle-1"></div>
+                    <div class="particle particle-2"></div>
+                    <div class="particle particle-3"></div>
+                </div>
+
+                <!-- Right: About Text -->
+                <div class="about-text">
+                    <span class="about-label">ABOUT ME</span>
+                    <h2>Creative Developer & Digital Creator</h2>
+                    <p class="about-description">
+                        I'm a digital creator who believes great work happens at the intersection 
+                        of creativity and technology. My mission is to turn complex ideas into 
+                        simple, beautiful experiences.
+                    </p>
+                    <p class="about-philosophy">
+                        Clean code. Bold vision. Zero compromise.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number">2+</span>
+                            <span class="stat-label">Years Experience</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">Projects Completed</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">3</span>
+                            <span class="stat-label">Specializations</span>
+                        </div>
+                    </div>
+                    <p class="scroll-hint">Scroll down to see what I offer ↓</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+   <!-- Services Section -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="section-header">
+                <span class="section-label">WHAT I OFFER</span>
+                <h2 class="section-title">Services</h2>
+                <p class="section-description">
+                    Specialized expertise across three creative domains
+                </p>
+            </div>
+
+            <!-- Service Cards -->
+            <div class="services-grid">
+                
+                <!-- Service 1: Video Editing -->
+                <div class="service-card" data-service="video">
+                    <div class="service-number">01</div>
+                    <div class="service-icon">
+                        <!-- Video Timeline Animation -->
+                        <div class="video-timeline">
+                            <div class="timeline-track">
+                                <div class="timeline-clip clip-1"></div>
+                                <div class="timeline-clip clip-2"></div>
+                                <div class="timeline-clip clip-3"></div>
+                            </div>
+                            <div class="timeline-playhead"></div>
+                        </div>
+                    </div>
+                    <h3 class="service-title">Video Editing</h3>
+                    <p class="service-description">
+                        Professional video editing that tells your story. From raw footage to 
+                        polished content, I bring your vision to life with precision cuts, 
+                        smooth transitions, and engaging visuals.
+                    </p>
+                    <ul class="service-features">
+                        <li>Color Grading & Correction</li>
+                        <li>Motion Graphics & Effects</li>
+                        <li>Audio Enhancement</li>
+                        <li>Social Media Optimization</li>
+                    </ul>
+                    <a href="#video-editing" class="service-link">
+                        Learn More
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M4 10h12m0 0l-4-4m4 4l-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Service 2: Web Development -->
+                <div class="service-card" data-service="web-dev">
+                    <div class="service-number">02</div>
+                    <div class="service-icon">
+                        <!-- Typing Code Animation -->
+                        <div class="code-editor">
+                            <div class="code-line">
+                                <span class="code-keyword">const</span>
+                                <span class="code-variable"> website</span>
+                                <span class="code-operator"> = </span>
+                                <span class="code-bracket">{</span>
+                            </div>
+                            <div class="code-line indent">
+                                <span class="code-property">design:</span>
+                                <span class="code-string"> "modern"</span>
+                                <span class="code-punctuation">,</span>
+                            </div>
+                            <div class="code-line indent">
+                                <span class="code-property">speed:</span>
+                                <span class="code-string"> "fast"</span>
+                                <span class="code-punctuation">,</span>
+                            </div>
+                            <div class="code-line indent">
+                                <span class="code-property">responsive:</span>
+                                <span class="code-boolean"> true</span>
+                            </div>
+                            <div class="code-line">
+                                <span class="code-bracket">}</span>
+                            </div>
+                            <div class="code-cursor"></div>
+                        </div>
+                    </div>
+                    <h3 class="service-title">Web Development</h3>
+                    <p class="service-description">
+                        Fast, responsive websites built with modern technologies. Clean code, 
+                        intuitive interfaces, and seamless user experiences that work 
+                        flawlessly across all devices.
+                    </p>
+                    <ul class="service-features">
+                        <li>React & Modern Frameworks</li>
+                        <li>Responsive Design</li>
+                        <li>SEO Optimization</li>
+                        <li>Performance Focused</li>
+                    </ul>
+                    <a href="#web-development" class="service-link">
+                        Learn More
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M4 10h12m0 0l-4-4m4 4l-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Service 3: Web Design -->
+                <div class="service-card" data-service="design">
+                    <div class="service-number">03</div>
+                    <div class="service-icon">
+                        <!-- Design Tools Animation -->
+                        <div class="design-canvas">
+                            <div class="design-shape shape-1"></div>
+                            <div class="design-shape shape-2"></div>
+                            <div class="design-shape shape-3"></div>
+                            <div class="design-cursor">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="white">
+                                    <path d="M3 3l7.07 16.97 2.51-7.39 7.39-2.51L3 3z"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 class="service-title">Web Design</h3>
+                    <p class="service-description">
+                        User-centered interfaces that combine aesthetics with functionality. 
+                        From wireframes to high-fidelity mockups, creating designs that 
+                        users love and remember.
+                    </p>
+                    <ul class="service-features">
+                        <li>UI/UX Design</li>
+                        <li>Figma & Prototyping</li>
+                        <li>Brand Identity</li>
+                        <li>Design Systems</li>
+                    </ul>
+                    <a href="#web-design" class="service-link">
+                        Learn More
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M4 10h12m0 0l-4-4m4 4l-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Work Section -->
+    <section id="work" class="work-section">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="section-header">
+                <span class="section-label">PORTFOLIO</span>
+                <h2 class="section-title">Featured Work</h2>
+                <p class="section-description">
+                    Selected projects showcasing my creative expertise
+                </p>
+            </div>
+
+            <!-- Work Grid -->
+            <div class="work-grid">
+                
+                <!-- Project 1: Video Editing Portfolio -->
+                <div class="work-card featured">
+                    <div class="work-image">
+                        <div class="work-overlay">
+                            <span class="work-category">Video Editing</span>
+                            <h3 class="work-title">Video Editing Portfolio</h3>
+                            <p class="work-subtitle">Complete showcase of video projects & testimonials</p>
+                            <a href="YOUR_VIDEO_EDITING_SITE_URL" target="_blank" class="work-btn">
+                                View Full Portfolio
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                    <path d="M5 15l10-10m0 0H5m10 0v10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </a>
+                        </div>
+                        <!-- Placeholder - replace with actual screenshot -->
+                        <div class="work-placeholder video-editing">
+                            <svg width="80" height="80" viewBox="0 0 24 24" fill="none">
+                                <path d="M23 7l-7 5 7 5V7z" fill="currentColor"/>
+                                <rect x="1" y="5" width="15" height="14" rx="2" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="work-details">
+                        <div class="work-tags">
+                            <span class="tag">Premiere Pro</span>
+                            <span class="tag">CapCut</span>
+                            <span class="tag">Color Grading</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: Web Development -->
+                <div class="work-card">
+                    <div class="work-image">
+                        <div class="work-overlay">
+                            <span class="work-category">Web Development</span>
+                            <h3 class="work-title">Video Editing Website</h3>
+                            <p class="work-subtitle">Full-stack portfolio website with modern design</p>
+                            <a href="YOUR_VIDEO_EDITING_SITE_URL" target="_blank" class="work-btn">
+                                View Project
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                    <path d="M5 15l10-10m0 0H5m10 0v10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </a>
+                        </div>
+                        <!-- Placeholder -->
+                        <div class="work-placeholder web-dev">
+                            <svg width="80" height="80" viewBox="0 0 24 24" fill="none">
+                                <path d="M16 18l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2M12 14l4.16-4.16a2.83 2.83 0 10-4-4L8 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="work-details">
+                        <div class="work-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">Responsive</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: Web Design (Coming Soon) -->
+                <div class="work-card coming-soon">
+                    <div class="work-image">
+                        <div class="work-overlay coming-soon-overlay">
+                            <span class="work-category">Web Design</span>
+                            <h3 class="work-title">Coming Soon</h3>
+                            <p class="work-subtitle">New design projects launching soon</p>
+                            <div class="coming-soon-badge">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                    <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                                    <path d="M12 6v6l4 2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                                <span>In Progress</span>
+                            </div>
+                        </div>
+                        <div class="work-placeholder design">
+                            <svg width="80" height="80" viewBox="0 0 24 24" fill="none">
+                                <rect x="3" y="3" width="7" height="7" rx="1" stroke="currentColor" stroke-width="2"/>
+                                <rect x="14" y="3" width="7" height="7" rx="1" stroke="currentColor" stroke-width="2"/>
+                                <rect x="3" y="14" width="7" height="7" rx="1" stroke="currentColor" stroke-width="2"/>
+                                <rect x="14" y="14" width="7" height="7" rx="1" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="work-details">
+                        <div class="work-tags">
+                            <span class="tag">Figma</span>
+                            <span class="tag">UI/UX</span>
+                            <span class="tag">WebFlow</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- CTA -->
+            <div class="work-cta">
+                <p>Interested in working together?</p>
+                <a href="#contact" class="btn-primary">
+                    <span>Let's Create Something</span>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M4 10h12m0 0l-4-4m4 4l-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+<!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="contact-content">
+                
+                <!-- Left Side: Info & Social -->
+                <div class="contact-info">
+                    <span class="section-label">GET IN TOUCH</span>
+                    <h2 class="contact-title">Let's Work Together</h2>
+                    <p class="contact-description">
+                        Have a project in mind? Let's create something amazing together. 
+                        I'm always open to discussing new projects, creative ideas, or 
+                        opportunities to be part of your vision.
+                    </p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M22 6l-10 7L2 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <div>
+                                <span class="contact-label">Email</span>
+                                <a href="mailto:your.email@example.com">ajdincuts@gmail.com</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M15.05 5A5 5 0 0119 8.95M15.05 1A9 9 0 0123 8.94m-1 7.98v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <div>
+                                <span class="contact-label">Phone</span>
+                                <a href="tel:+38762123456">Soon...</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Social Links -->
+                    <div class="social-links">
+                        <h3>Follow Me</h3>
+                        <div class="social-icons">
+                            <a href="https://instagram.com/ajdincuts" target="_blank" class="social-icon instagram">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                    <rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="2"/>
+                                    <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2"/>
+                                    <circle cx="17.5" cy="6.5" r="1.5" fill="currentColor"/>
+                                </svg>
+                                <span>Instagram</span>
+                            </a>
+                            
+                            <a href="https://tiktok.com/@your_username" target="_blank" class="social-icon tiktok">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-5.2 1.74 2.89 2.89 0 012.31-4.64 2.93 2.93 0 01.88.13V9.4a6.84 6.84 0 00-1-.05A6.33 6.33 0 005 20.1a6.34 6.34 0 0010.86-4.43v-7a8.16 8.16 0 004.77 1.52v-3.4a4.85 4.85 0 01-1-.1z"/>
+                                </svg>
+                                <span>TikTok</span>
+                            </a>
+                            
+                            <a href="https://youtube.com/@your_channel" target="_blank" class="social-icon youtube">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                    <path d="M22.54 6.42a2.78 2.78 0 00-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 00-1.94 2A29 29 0 001 11.75a29 29 0 00.46 5.33A2.78 2.78 0 003.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 001.94-2 29 29 0 00.46-5.25 29 29 0 00-.46-5.33z" stroke="currentColor" stroke-width="2"/>
+                                    <path d="M9.75 15.02l5.75-3.27-5.75-3.27v6.54z" fill="currentColor"/>
+                                </svg>
+                                <span>YouTube</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Side: Contact Form -->
+                <div class="contact-form-container">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name" placeholder="John Doe" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Your Email</label>
+                            <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" placeholder="Project Inquiry">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="6" placeholder="Tell me about your project..." required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn-submit">
+                            <span>Send Message</span>
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M18 2L9 11M18 2l-6 16-3-7-7-3 16-6z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                    </form>
+                    
+                    <!-- Success Message (hidden by default) -->
+                    <div class="form-success" id="formSuccess">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none">
+                            <circle cx="12" cy="12" r="10" stroke="#00D4FF" stroke-width="2"/>
+                            <path d="M8 12l2 2 4-4" stroke="#00D4FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <h3>Message Sent!</h3>
+                        <p>Thank you for reaching out. I'll get back to you soon.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                
+                <!-- Column 1: Brand -->
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <img src="assets/as-logo.jpg" alt="AjdinServices">
+                    </div>
+                    <p class="footer-description">
+                        Creative developer transforming ideas into digital experiences.
+                    </p>
+                    <p class="footer-copyright">
+                        © 2026 AjdinServices<br>
+                        Made with <span class="heart">💙</span> in Sarajevo
+                    </p>
+                </div>
+
+                <!-- Column 2: Quick Links -->
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#work">Work</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Follow Me -->
+                <div class="footer-column">
+                    <h4>Follow Me</h4>
+                    <div class="footer-social">
+                        <a href="https://www.instagram.com/ajdincuts" target="_blank" class="footer-social-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                                <rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="2"/>
+                                <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2"/>
+                                <circle cx="17.5" cy="6.5" r="1.5" fill="currentColor"/>
+                            </svg>
+                            Instagram
+                        </a>
+                        
+                        <a href="https://tiktok.com/@your_username" target="_blank" class="footer-social-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-5.2 1.74 2.89 2.89 0 012.31-4.64 2.93 2.93 0 01.88.13V9.4a6.84 6.84 0 00-1-.05A6.33 6.33 0 005 20.1a6.34 6.34 0 0010.86-4.43v-7a8.16 8.16 0 004.77 1.52v-3.4a4.85 4.85 0 01-1-.1z"/>
+                            </svg>
+                            TikTok
+                        </a>
+                        
+                        <a href="https://youtube.com/@your_channel" target="_blank" class="footer-social-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                                <path d="M22.54 6.42a2.78 2.78 0 00-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 00-1.94 2A29 29 0 001 11.75a29 29 0 00.46 5.33A2.78 2.78 0 003.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 001.94-2 29 29 0 00.46-5.25 29 29 0 00-.46-5.33z" stroke="currentColor" stroke-width="2"/>
+                                <path d="M9.75 15.02l5.75-3.27-5.75-3.27v6.54z" fill="currentColor"/>
+                            </svg>
+                            YouTube
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <!-- Scroll Down Arrow -->
+    <div class="scroll-down">
+        <span>Scroll</span>
+        <div class="arrow-down">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M12 5L12 19M12 19L5 12M12 19L19 12" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+        </div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M12 19L12 5M12 5L19 12M12 5L5 12" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+    </button>
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="script.js"></script>
+    </div>
+</body>
+</html>
